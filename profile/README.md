@@ -11,8 +11,9 @@
 **plektaro** keeps the shared memory of a work – code, text, designs or data: its branches, merges and signed
 approvals – self-hosted, federated or local-first. It is free software – everything included, no telemetry.
 
-> plektaro is at its beginning: there is nothing to install yet. Start with the
-> [whitepaper](https://github.com/plektaro/whitepaper).
+> **Status:** early – the first [release](https://github.com/plektaro/plektaro/releases) is a Git server with accounts, pull
+> requests, issues, jobs and signed approvals; before 1.0, a new minor version may break things. Start with the
+> [documentation](https://plektaro.github.io/plektaro/) or the [whitepaper](https://github.com/plektaro/whitepaper).
 
 ### Same rules as falkOSS
 
